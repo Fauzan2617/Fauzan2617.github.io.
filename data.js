@@ -20,12 +20,9 @@ const data = {
     { tahun: "Sertifikasi", judul: "Kursus dan tes", grup: "Sertifikasi", isi: "Machine Learning A-Z dan Deep Learning A-Z (Udemy), Belajar Dasar AI (Dicoding), TOEFL Prediction 593." }
   ],
   projects: [
-    { judul: "Fake News Classification", kategori: "Machine Learning", isi: "Tugas akhir: pipeline end-to-end pendeteksi hoaks berbahasa Indonesia dengan Stacking Ensemble.", teknologi: "Scikit-learn, FastAPI, Streamlit, MLflow, Docker", link: "" },
-    { judul: "Nakama AI Assistant", kategori: "AI Assistant", isi: "Chatbot RAG untuk kolaborasi tim dan analisis dukungan operasional.", teknologi: "FastAPI, PostgreSQL, ChromaDB, Gemini, Docker", link: "" },
-    { judul: "DocuMind AI", kategori: "AI Assistant", isi: "Pipeline RAG dengan orkestrasi LLM, vector search, dan monitoring.", teknologi: "LangGraph, LlamaIndex, ChromaDB, FastAPI, MLflow", link: "" },
-    { judul: "UJI Bot", kategori: "AI Assistant", isi: "Bot WhatsApp hybrid untuk respons otomatis berbasis AI.", teknologi: "Node.js, Python, Gemini, Baileys", link: "" },
-    { judul: "House Price Classification", kategori: "Machine Learning", isi: "Klasifikasi kategori harga rumah berdasarkan fitur properti.", teknologi: "Python, Scikit-learn, Pandas", link: "" },
-    { judul: "Bank Customer Classification", kategori: "Machine Learning", isi: "Klasifikasi nasabah bank untuk mendukung pengambilan keputusan.", teknologi: "Python, Scikit-learn, Pandas", link: "" },
-    { judul: "Antara2Dimensi", kategori: "Konten AI", isi: "Mengelola channel YouTube horor dengan bantuan AI.", teknologi: "ChatGPT, Gemini, Filmora", link: "" }
+    { judul: "Fake News Classification", kategori: "Machine Learning", isi: "Tugas akhir: pipeline end-to-end pendeteksi hoaks berbahasa Indonesia dengan Stacking Ensemble.", teknologi: "Scikit-learn, FastAPI, Streamlit, MLflow, Docker", link: "http://70.153.81.115:8501/" },
+    { judul: "UJI Bot", kategori: "AI Assistant", isi: "Bot WhatsApp hybrid untuk respons otomatis berbasis AI.", teknologi: "Node.js, Python, Gemini, Baileys", link: "https://github.com/Fauzan2617/uji-bot" },
+    { judul: "Bank Customer Classification", kategori: "Machine Learning", isi: "Klasifikasi nasabah bank untuk mendukung pengambilan keputusan.", teknologi: "Python, Scikit-learn, Pandas", link: "https://colab.research.google.com/drive/1SArbcL3iF49KMoxdCHTKIiKaa6Zl0BWN?usp=sharing" },
+    { judul: "Antara2Dimensi", kategori: "Konten AI", isi: "Mengelola channel YouTube horor dengan bantuan AI.", teknologi: "ChatGPT, Gemini, Filmora", link: "https://youtu.be/Z21M8O-LD3c?si=2FAra-VpPPbXBX9k" }
   ]
 };
