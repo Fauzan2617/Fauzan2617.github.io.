@@ -2,7 +2,7 @@
 
 Website portofolio pribadi: profil, pengalaman, organisasi, pendidikan, sertifikasi, project, dan CV.
 
-**Live:** https://fauzan2617.github.io
+**Live:** https://fauzan2617.github.io/Fauzan2617.github.io./
 
 ## Fitur
 - Animasi jaring titik yang mengikuti kursor dan efek mengetik
