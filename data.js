@@ -23,6 +23,6 @@ const data = {
     { judul: "Fake News Classification", kategori: "Machine Learning", isi: "Tugas akhir: pipeline end-to-end pendeteksi hoaks berbahasa Indonesia dengan Stacking Ensemble.", teknologi: "Scikit-learn, FastAPI, Streamlit, MLflow, Docker", link: "http://70.153.81.115:8501/" },
     { judul: "UJI Bot", kategori: "AI Assistant", isi: "Bot WhatsApp hybrid untuk respons otomatis berbasis AI.", teknologi: "Node.js, Python, Gemini, Baileys", link: "https://github.com/Fauzan2617/uji-bot" },
     { judul: "Bank Customer Classification", kategori: "Machine Learning", isi: "Klasifikasi nasabah bank untuk mendukung pengambilan keputusan.", teknologi: "Python, Scikit-learn, Pandas", link: "https://colab.research.google.com/drive/1SArbcL3iF49KMoxdCHTKIiKaa6Zl0BWN?usp=sharing" },
-    { judul: "Antara2Dimensi", kategori: "Konten AI", isi: "Mengelola channel YouTube horor dengan bantuan AI.", teknologi: "ChatGPT, Gemini, Filmora", link: "https://youtu.be/Z21M8O-LD3c?si=2FAra-VpPPbXBX9k" }
+    { judul: "Antara2Dimensi", kategori: "Konten AI", isi: "Mengelola channel YouTube horor dengan bantuan AI.", teknologi: "ChatGPT, Gemini, Filmora", link: "https://www.youtube.com/@Antara2Dimensi" }
   ]
 };
